@@ -1,7 +1,7 @@
 # Command-Line Chess
-[original repo click here](https://github.com/cizyypie/command-line-chess](https://github.com/cizyypie/Week2-Backend-Fundamental-MVC/tree/main/logic_nolep/chess_cli))
+[original repo click here](https://github.com/cizyypie/Week2-Backend-Fundamental-MVC/tree/main/logic_nolep/chess_cli)
 
-<img width="357" height="268" alt="Screenshot 2026-05-22 192359" src="https://github.com/user-attachments/assets/94f6e079-8004-4c64-9ec8-2cfd74439d30" /> <img width="336" height="266" alt="Screenshot 2026-05-22 192349" src="https://github.com/user-attachments/assets/45142884-0220-4a33-9b2e-065208cbd9a2" />
+<img width="357" height="268" alt="Screenshot 2026-05-22 192359" src="https://github.com/user-attachments/assets/94f6e079-8004-4c64-9ec8-2cfd74439d30" />  <img width="336" height="266" alt="Screenshot 2026-05-22 192349" src="https://github.com/user-attachments/assets/45142884-0220-4a33-9b2e-065208cbd9a2" />
 
 ## Overview
 This is a fully functional, two-player chess game that runs entirely in the terminal. I built this to showcase my grasp of Object-Oriented Programming (OOP), modular code design, and complex state management. Players interact with the game by typing standard chess coordinates (like "e2 e4"), and the board updates in real-time right in the console.
